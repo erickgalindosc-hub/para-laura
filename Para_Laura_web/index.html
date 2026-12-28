@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#100b16">
+<title>Para Laura 💜 | Nuestros 4 meses</title>
+<style>
+:root{--bg:#09070d;--panel:#17101f;--purple:#a855f7;--lilac:#d8b4fe;--text:#f8f2ff;--muted:#c7b9d1;--line:#4b2868}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 15% 10%,#48205e66,transparent 38%),radial-gradient(ellipse at 85% 65%,#35144c66,transparent 42%),linear-gradient(145deg,#09070d,#130c1b 55%,#08060b)}
+body:after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.13;background-image:radial-gradient(#e9caff 1px,transparent 1px);background-size:37px 37px}
+a{color:inherit}
+.hero{min-height:92vh;display:grid;place-items:center;text-align:center;padding:70px 22px;position:relative;overflow:hidden}
+.hero-inner{max-width:850px}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--lilac);font:600 .72rem Arial,sans-serif}
+h1{font-size:clamp(2.7rem,7vw,5.7rem);line-height:1.05;margin:22px 0;color:#fff;text-shadow:0 0 35px #a855f766}
+h1 em{font-style:normal;color:var(--lilac)}
+.hero p{font-size:clamp(1.05rem,2vw,1.3rem);color:var(--muted);max-width:620px;margin:0 auto 30px}
+.heart{font-size:2.4rem;color:var(--purple);filter:drop-shadow(0 0 12px #a855f7)}
+.cta{display:inline-block;text-decoration:none;border:1px solid #b879ee;border-radius:999px;padding:12px 24px;color:#f4e5ff;background:#21132d;transition:.25s}
+.cta:hover{transform:translateY(-3px);background:#3a1b50;box-shadow:0 0 25px #a855f755}
+.scroll-note{display:block;margin-top:55px;color:#9d8aa9;font: .72rem Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase}
+.intro{text-align:center;padding:25px 20px 65px}
+.intro h2,.final h2{font-size:clamp(2rem,4vw,3.2rem);margin:0 0 12px}
+.intro p{color:var(--muted);max-width:640px;margin:auto}
+.gallery{width:min(1120px,92vw);margin:0 auto 100px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.memory-card{background:linear-gradient(145deg,#1d1425,#100c15);border:1px solid #593477;border-radius:22px;overflow:hidden;box-shadow:0 16px 55px #0008;transition:transform .35s,border-color .35s}
+.memory-card:hover{transform:translateY(-5px);border-color:#b879ee}
+.photo-wrap{position:relative;background:#0e0a12;overflow:hidden}
+.photo-wrap img{display:block;width:100%;height:clamp(250px,38vw,440px);object-fit:contain;background:#080609}
+.photo-number{position:absolute;left:15px;top:15px;background:#0b0712cc;border:1px solid #b879ee88;color:#ead6ff;border-radius:30px;padding:5px 11px;font: .65rem Arial,sans-serif;letter-spacing:.13em}
+.memory-copy{padding:20px 24px 25px;text-align:center}
+.tiny-heart{font-size:1.4rem;color:#c084fc}
+.memory-copy p{margin:7px auto 0;max-width:460px;font-size:1.12rem;color:#e9dff0}
+.final{width:min(900px,90vw);margin:0 auto 90px;padding:clamp(32px,6vw,70px);text-align:center;border:1px solid #75449a;border-radius:28px;background:linear-gradient(145deg,#21142b,#100c15);box-shadow:0 0 70px #7e22ce22}
+.final h2{color:var(--lilac)}
+.final .message{font-size:clamp(1.1rem,2.2vw,1.4rem);color:#f5eafa;line-height:1.9}
+.signature{margin-top:28px;color:#c084fc;font-size:1.25rem;font-style:italic}
+footer{text-align:center;padding:0 20px 40px;color:#95859e;font: .8rem Arial,sans-serif}
+.sparkle{position:absolute;color:#a855f7;opacity:.6;font-size:1.5rem;animation:float 5s ease-in-out infinite}
+.s1{top:20%;left:12%}.s2{right:13%;top:27%;animation-delay:1s}.s3{bottom:20%;right:20%;animation-delay:2s}
+@keyframes float{50%{transform:translateY(-14px) rotate(12deg);opacity:1}}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.reveal.show{opacity:1;transform:none}
+@media(max-width:700px){.gallery{grid-template-columns:1fr;gap:22px;width:min(560px,92vw)}.hero{min-height:82vh}.photo-wrap img{height:auto;max-height:520px;min-height:230px}.memory-copy{padding:18px}.scroll-note{margin-top:40px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <span class="sparkle s1">✦</span><span class="sparkle s2">♡</span><span class="sparkle s3">✧</span>
+  <div class="hero-inner">
+    <div class="heart">♡</div>
+    <div class="eyebrow">Un pequeño rincón para nosotros</div>
+    <h1>Amor, estos <em>4 meses</em><br>han sido lo mejor a tu lado</h1>
+    <p>Cuatro meses de momentos, sonrisas, abrazos y recuerdos que quiero guardar con muchísimo cariño. Esta es una pequeña colección de nosotros, Laura.</p>
+    <a class="cta" href="#recuerdos">Ver nuestros recuerdos ↓</a>
+    <span class="scroll-note">hecho con cariño, para ti · Laura ♡</span>
+  </div>
+</header>
+<section class="intro" id="recuerdos">
+  <div class="eyebrow">Cada foto, un pedacito de nuestra historia</div>
+  <h2>Mis momentos contigo <span style="color:#c084fc">💜</span></h2>
+  <p>No son solo fotografías. Son instantes que me gusta recordar porque en ellos estás tú.</p>
+</section>
+<main class="gallery">
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-01.png" alt="Recuerdo 1 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 01</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Hay sonrisas que hacen que cualquier día se vuelva mi favorito. La tuya es una de ellas. 💜</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-02.jpg" alt="Recuerdo 2 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 02</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Hasta en los recuerdos más sencillos encuentro una razón para sonreír: tú y yo.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-03.jpg" alt="Recuerdo 3 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 03</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Me encanta compartir momentos contigo y guardar cada pedacito de nuestra historia.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-04.jpg" alt="Recuerdo 4 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 04</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>A tu lado hasta una foto cualquiera se convierte en un recuerdo que quiero conservar.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-05.jpg" alt="Recuerdo 5 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 05</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Me gusta verte feliz, cerquita de mí y siendo tú misma. Eso ya es muchísimo.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-06.jpg" alt="Recuerdo 6 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 06</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Contigo aprendí que los planes más bonitos son los que se viven juntos.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-07.jpg" alt="Recuerdo 7 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 07</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Tu compañía tiene esa magia de hacer que todo se sienta un poquito mejor.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-08.jpg" alt="Recuerdo 8 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 08</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Podría quedarme mil veces en un abrazo como este. Gracias por tanto cariño.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-09.png" alt="Recuerdo 9 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 09</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Mi lugar favorito no siempre es un sitio: muchas veces eres tú.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-11.jpg" alt="Recuerdo 11 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 10</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Cada foto guarda un instante, pero lo que siento por ti no cabe en una sola imagen.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-12.png" alt="Recuerdo 12 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 11</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Me haces sonreír incluso cuando no te das cuenta. Qué suerte tenerte.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-13.jpg" alt="Recuerdo 13 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 12</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Tus abrazos tienen algo especial: hacen que el mundo vaya más despacio.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-14.jpg" alt="Recuerdo 14 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 13</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Quiero seguir coleccionando días, risas y aventuras contigo.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-15.jpg" alt="Recuerdo 15 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 14</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>No necesito que todo sea perfecto; me basta con que podamos vivirlo juntos.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-16.jpg" alt="Recuerdo 16 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 15</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Amo esos momentos espontáneos que terminan siendo de mis recuerdos preferidos.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-19.jpg" alt="Recuerdo 19 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 16</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Un recuerdo más para nuestra pequeña historia. Ojalá vengan muchísimos.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-21.jpg" alt="Recuerdo 21 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 17</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Si pudiera repetir algunos días, elegiría una y otra vez los que compartí contigo.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-22.jpg" alt="Recuerdo 22 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 18</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Esta foto me recuerda lo afortunado que me siento de tenerte en mi vida.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-23.jpg" alt="Recuerdo 23 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 19</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>No importa si estamos haciendo algo enorme o algo simple: contigo vale la pena.</p>
+        </div>
+      </article>
+
+      <article class="memory-card reveal">
+        <div class="photo-wrap">
+          <img src="fotos/recuerdo-24.png" alt="Recuerdo 24 de Laura y su pareja" loading="lazy">
+          <span class="photo-number">RECUERDO 20</span>
+        </div>
+        <div class="memory-copy">
+          <span class="tiny-heart">♡</span>
+          <p>Por más fotos, más abrazos, más risas y muchos meses construyendo algo bonito. 💜</p>
+        </div>
+      </article>
+</main>
+<section class="final">
+  <div class="heart">♡</div>
+  <div class="eyebrow">Y antes de terminar, quiero decirte algo</div>
+  <h2>Para ti, Laura</h2>
+  <p class="message">Amor, en serio gracias por ser tan bonita conmigo, por tenerme paciencia, por ser así de especial conmigo y por permitirme entrar a tu vida. Aunque cometo mis errores, los intento enmendar porque en serio te quiero mucho y eres alguien muy especial para mí. Gracias por estos cuatro meses y por cada momento que me has regalado. Quiero seguir aprendiendo, cuidando lo nuestro y creando muchos recuerdos bonitos a tu lado. 💜</p>
+  <div class="signature">Con muchísimo cariño, para mi niña. ♡</div>
+</section>
+<footer>Hecho con amor · Tú y yo, un recuerdo a la vez ♡</footer>
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => { if(entry.isIntersecting){ entry.target.classList.add('show'); observer.unobserve(entry.target); }});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+</script>
+</body>
+</html>
